@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default;
+ }
+
+
+ @plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  --color-primary: blue;
+  --color-secondary: teal;
+}
+
+.text-gradient {
+  @apply bg-gradient-to-r from-[#632EE3] to-[#9F62F2] font-bold;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.btn-gradient {
+  @apply text-white font-semibold py-2 px-4 rounded-lg bg-gradient-to-r from-[#632EE3] to-[#9F62F2];
+}
+
+body{
+  background-color: #f5f5f5;
+}
